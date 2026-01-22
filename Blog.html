@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growthify Insights | Marketing Intelligence</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="loader">
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+                <div class="loader-circle"></div>
+            </div>
+            <h3 class="loader-text">Loading Insights<span class="dot">...</span></h3>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-chart-growth"></i>
+                    </div>
+                    <span class="logo-text">Growthify<span class="logo-dot">.</span></span>
+                </a>
+
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-home"></i></span>
+                        <span class="nav-text">Home</span>
+                    </a>
+                    <a href="blog.html" class="nav-link active">
+                        <span class="nav-icon"><i class="fas fa-newspaper"></i></span>
+                        <span class="nav-text">Insights</span>
+                    </a>
+                    <a href="services.html" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-cogs"></i></span>
+                        <span class="nav-text">Services</span>
+                    </a>
+                    <a href="#case-studies" class="nav-link">
+                        <span class="nav-icon"><i class="fas fa-chart-line"></i></span>
+                        <span class="nav-text">Case Studies</span>
+                    </a>
+                </div>
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="search-container">
+                        <button class="search-toggle" id="searchToggle">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <div class="search-box" id="searchBox">
+                            <input type="text" placeholder="Search insights..." class="search-input">
+                            <button class="search-submit">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <a href="#newsletter" class="btn btn-primary btn-sm">
+                        <span>Subscribe</span>
+                        <i class="fas fa-bell"></i>
+                    </a>
+                </div>
+
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Blog Hero -->
+    <section class="blog-hero">
+        <div class="container">
+            <div class="blog-hero-content">
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <i class="fas fa-chevron-right"></i>
+                    <span>Marketing Insights</span>
+                </nav>
+                
+                <h1 class="blog-hero-title">
+                    <span class="hero-title-line">Expert Marketing</span>
+                    <span class="hero-title-line gradient-text">Insights & Strategies</span>
+                </h1>
+                
+                <p class="blog-hero-subtitle">
+                    Discover cutting-edge research, data-driven strategies, and actionable insights from industry leaders.
+                </p>
+                
+                <div class="blog-hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Articles Published</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">45k+</div>
+                        <div class="stat-label">Monthly Readers</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">95%</div>
+                        <div class="stat-label">Reader Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content -->
+    <main class="blog-main">
+        <div class="container">
+            <div class="blog-layout">
+                <!-- Main Content -->
+                <div class="blog-content">
+                    <!-- Featured Article -->
+                    <article class="featured-article" id="ai-revolution">
+                        <div class="featured-badge">
+                            <i class="fas fa-star"></i> Featured Article
+                        </div>
+                        
+                        <div class="article-image"><img src="milad-fakurian-sin5WZzF1U0-unsplash.jpg" width="787px" height="295px">
+                            <div class="image-placeholder featured-bg">
+                                <div class="image-overlay">
+                                    <i class="fas fa-robot"></i>
+                                </div>
+                            </div>
+                            <div class="article-category ai-category">AI Marketing</div>
+                        </div>
+                        
+                        <div class="article-content">
+                            <div class="article-meta">
+                                <div class="author">
+                                    <div class="author-avatar">
+                                        <div class="avatar-placeholder">SM</div>
+                                    </div>
+                                    <div class="author-info">
+                                        <h4>Sarah Mitchell</h4>
+                                        <p>Lead AI Strategist • 8 min read</p>
+                                    </div>
+                                </div>
+                                <div class="article-date">
+                                    <i class="far fa-calendar"></i> March 20, 2024
+                                </div>
+                            </div>
+                            
+                            <h2 class="article-title">
+                                The Complete Guide to AI-Powered Marketing in 2024
+                            </h2>
+                            
+                            <p class="article-excerpt">
+                                Discover how artificial intelligence is revolutionizing every aspect of digital marketing, from predictive analytics to hyper-personalized content creation. Learn practical strategies to implement AI in your campaigns today.
+                            </p>
+                            
+                            <div class="article-tags">
+                                <span class="tag">Artificial Intelligence</span>
+                                <span class="tag">Marketing Automation</span>
+                                <span class="tag">Personalization</span>
+                                <span class="tag">Data Analytics</span>
+                            </div>
+                            
+                            <a href="#" class="btn btn-primary">
+                                <span>Read Full Article</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Grid -->
+                    <div class="blog-grid-header">
+                        <h3 class="grid-title">Latest Insights</h3>
+                        <div class="grid-filter">
+                            <button class="filter-btn active" data-filter="all">All Topics</button>
+                            <button class="filter-btn" data-filter="seo">SEO</button>
+                            <button class="filter-btn" data-filter="social">Social Media</button>
+                            <button class="filter-btn" data-filter="content">Content</button>
+                            <button class="filter-btn" data-filter="analytics">Analytics</button>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-grid">
+                        <!-- SEO Article -->
+                        <article class="blog-article" data-category="seo" id="seo-guide">
+                            <div class="article-image"> <img src="images.png" width="380px">
+                                <div class="image-placeholder seo-bg">
+                                    <div class="image-overlay">
+                                        <i class="fas fa-search"></i>
+                                    </div>
+                                </div>
+                                <div class="article-category seo-category">SEO</div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">
+                                    Google's 2024 Algorithm Update: Complete Guide
+                                </h3>
+                                <p class="article-excerpt">
+                                    Everything you need to know about Google's latest algorithm updates and how to optimize your website for better rankings.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="meta-date"><i class="far fa-calendar"></i> Mar 18, 2024</span>
+                                    <span class="meta-read"><i class="far fa-clock"></i> 6 min</span>
+                                </div>
+                                <a href="#" class="article-read-more">
+                                    <span>Read Article</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Social Media Article -->
+                        <article class="blog-article" data-category="social" id="tiktok-strategies">
+                            <div class="article-image"><img src="tiktok-marketing-strategy-2025-how-nepali-companies-can-succeed-on-the-platform2025-05-04-154211.jpeg" width="380px" height="180px">
+                                <div class="image-placeholder social-bg">
+                                    <div class="image-overlay">
+                                        <i class="fas fa-hashtag"></i>
+                                    </div>
+                                </div>
+                                <div class="article-category social-category">Social Media</div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">
+                                    TikTok Strategies That Work for B2B Brands
+                                </h3>
+                                <p class="article-excerpt">
+                                    Advanced techniques for creating viral Reels content that drives engagement and conversions for professional services.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="meta-date"><i class="far fa-calendar"></i> Mar 15, 2024</span>
+                                    <span class="meta-read"><i class="far fa-clock"></i> 5 min</span>
+                                </div>
+                                <a href="#" class="article-read-more">
+                                    <span>Read Article</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Content Article -->
+                        <article class="blog-article" data-category="content">
+                            <div class="article-image"> <img src="playbuzz-interactive-content.webp" alt="">
+                                <div class="image-placeholder content-bg">
+                                    <div class="image-overlay">
+                                        <i class="fas fa-pen-fancy"></i>
+                                    </div>
+                                </div>
+                                <div class="article-category content-category">Content</div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">
+                                    Interactive Content That Converts Visitors
+                                </h3>
+                                <p class="article-excerpt">
+                                    How quizzes, calculators, and interactive tools can dramatically increase engagement and lead generation.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="meta-date"><i class="far fa-calendar"></i> Mar 12, 2024</span>
+                                    <span class="meta-read"><i class="far fa-clock"></i> 7 min</span>
+                                </div>
+                                <a href="#" class="article-read-more">
+                                    <span>Read Article</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Analytics Article -->
+                        <article class="blog-article" data-category="analytics">
+                            <div class="article-image"><img src="images.jpg" width="380px">
+                                <div class="image-placeholder analytics-bg">
+                                    <div class="image-overlay">
+                                        <i class="fas fa-chart-bar"></i>
+                                    </div>
+                                </div>
+                                <div class="article-category analytics-category">Analytics</div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">
+                                    Data-Driven Decision Making for Marketers
+                                </h3>
+                                <p class="article-excerpt">
+                                    How to leverage analytics to make informed marketing decisions that drive real business growth and ROI.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="meta-date"><i class="far fa-calendar"></i> Mar 10, 2024</span>
+                                    <span class="meta-read"><i class="far fa-clock"></i> 8 min</span>
+                                </div>
+                                <a href="#" class="article-read-more">
+                                    <span>Read Article</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- SEO Article 2 -->
+                        <article class="blog-article" data-category="seo">
+                            <div class="article-image"><img src="images 2.jpg" width="380px">
+                                <div class="image-placeholder seo-bg">
+                                    <div class="image-overlay">
+                                        <i class="fas fa-mobile-alt"></i>
+                                    </div>
+                                </div>
+                                <div class="article-category seo-category">SEO</div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">
+                                    Voice Search Optimization: The Future of SEO
+                                </h3>
+                                <p class="article-excerpt">
+                                    How to optimize your content for voice search as smart speakers become mainstream in households worldwide.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="meta-date"><i class="far fa-calendar"></i> Mar 8, 2024</span>
+                                    <span class="meta-read"><i class="far fa-clock"></i> 6 min</span>
+                                </div>
+                                <a href="#" class="article-read-more">
+                                    <span>Read Article</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- Social Article 2 -->
+                        <article class="blog-article" data-category="social">
+                            <div class="article-image"><img src="WhatsApp-Image-2024-05-22-at-11.20.58-AM-1.jpeg" width="380px">
+                                <div class="image-placeholder social-bg">
+                                    <div class="image-overlay">
+                                        <i class="fab fa-linkedin"></i>
+                                    </div>
+                                </div>
+                                <div class="article-category social-category">Social Media</div>
+                            </div>
+                            <div class="article-content">
+                                <h3 class="article-title">
+                                    LinkedIn B2B Marketing Strategies 2024
+                                </h3>
+                                <p class="article-excerpt">
+                                    Advanced techniques for generating high-quality leads through LinkedIn marketing and thought leadership.
+                                </p>
+                                <div class="article-meta">
+                                    <span class="meta-date"><i class="far fa-calendar"></i> Mar 5, 2024</span>
+                                    <span class="meta-read"><i class="far fa-clock"></i> 5 min</span>
+                                </div>
+                                <a href="#" class="article-read-more">
+                                    <span>Read Article</span>
+                                    <i class="fas fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="pagination-btn active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">3</button>
+                        <button class="pagination-btn">4</button>
+                        <button class="pagination-btn next">
+                            <span>Next</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="blog-sidebar">
+                    <!-- Search Widget -->
+                    <div class="sidebar-widget search-widget">
+                        <h4 class="widget-title">Search Insights</h4>
+                        <div class="search-form">
+                            <input type="text" placeholder="Search articles..." class="search-input">
+                            <button class="search-btn">
+                                <i class="fas fa-search"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter Widget -->
+                    <div class="sidebar-widget newsletter-widget">
+                        <div class="widget-icon">
+                            <i class="fas fa-envelope-open-text"></i>
+                        </div>
+                        <h4 class="widget-title">Weekly Insights</h4>
+                        <p class="widget-description">
+                            Get the latest marketing strategies delivered directly to your inbox every Monday.
+                        </p>
+                        <form class="widget-form">
+                            <input type="email" placeholder="Your email address" class="widget-input">
+                            <button type="submit" class="widget-btn">
+                                <span>Subscribe</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                        <p class="widget-note">No spam. Unsubscribe anytime.</p>
+                    </div>
+
+                    <!-- Popular Articles -->
+                    <div class="sidebar-widget popular-widget">
+                        <h4 class="widget-title">Most Read Articles</h4>
+                        <div class="popular-articles">
+                            <article class="popular-article">
+                                <div class="popular-rank">1</div>
+                                <div class="popular-content">
+                                    <h5>The AI Marketing Revolution 2024</h5>
+                                    <div class="popular-meta">
+                                        <span>Mar 20, 2024</span>
+                                        <span>•</span>
+                                        <span>8 min read</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <article class="popular-article">
+                                <div class="popular-rank">2</div>
+                                <div class="popular-content">
+                                    <h5>2024 SEO Trends Report</h5>
+                                    <div class="popular-meta">
+                                        <span>Mar 15, 2024</span>
+                                        <span>•</span>
+                                        <span>6 min read</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <article class="popular-article">
+                                <div class="popular-rank">3</div>
+                                <div class="popular-content">
+                                    <h5>Social Media ROI Tracking Guide</h5>
+                                    <div class="popular-meta">
+                                        <span>Mar 10, 2024</span>
+                                        <span>•</span>
+                                        <span>7 min read</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="sidebar-widget categories-widget">
+                        <h4 class="widget-title">Categories</h4>
+                        <div class="categories-list">
+                            <a href="#" class="category-item">
+                                <span class="category-name">SEO & SEM</span>
+                                <span class="category-count">24</span>
+                            </a>
+                            <a href="#" class="category-item">
+                                <span class="category-name">Social Media</span>
+                                <span class="category-count">18</span>
+                            </a>
+                            <a href="#" class="category-item">
+                                <span class="category-name">Content Marketing</span>
+                                <span class="category-count">22</span>
+                            </a>
+                            <a href="#" class="category-item">
+                                <span class="category-name">Email Marketing</span>
+                                <span class="category-count">15</span>
+                            </a>
+                            <a href="#" class="category-item">
+                                <span class="category-name">Analytics</span>
+                                <span class="category-count">12</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Tags Widget -->
+                    <div class="sidebar-widget tags-widget">
+                        <h4 class="widget-title">Popular Tags</h4>
+                        <div class="tags-list">
+                            <span class="tag">AI Marketing</span>
+                            <span class="tag">SEO</span>
+                            <span class="tag">Social Media</span>
+                            <span class="tag">Content Strategy</span>
+                            <span class="tag">Analytics</span>
+                            <span class="tag">Growth Hacking</span>
+                            <span class="tag">Email Marketing</span>
+                            <span class="tag">Conversion</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Newsletter Section (FIXED) -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-icon">
+                    <i class="fas fa-paper-plane"></i>
+                </div>
+                <h2 class="newsletter-title">Never Miss an Insight</h2>
+                <p class="newsletter-subtitle">
+                    Join 25,000+ marketers who receive our weekly newsletter with cutting-edge strategies and industry updates.
+                </p>
+                <form class="newsletter-form">
+                    <div class="form-group">
+                        <input type="email" placeholder="Enter your work email" class="form-input" required>
+                        <button type="submit" class="btn btn-primary btn-subscribe">
+                            <span class="subscribe-text">Subscribe Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    <p class="form-note">We respect your privacy. Unsubscribe at any time. No spam ever.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-chart-growth"></i>
+                        </div>
+                        <span class="logo-text">Growthify<span class="logo-dot">.</span></span>
+                    </a>
+                    <p class="footer-description">
+                        Premium digital marketing insights and strategies for modern businesses.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="#case-studies">Case Studies</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Free Tools</a></li>
+                        <li><a href="#">Templates</a></li>
+                        <li><a href="#">Research Papers</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Glossary</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> insights@growthify.com</p>
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-map-marker-alt"></i> San Francisco, CA</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Growthify Insights. All rights reserved. <a href="#">Privacy Policy</a> | <a href="#">Terms</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
